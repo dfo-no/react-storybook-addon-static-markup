@@ -1,8 +1,9 @@
 import React from 'react';
-import addons from '@storybook/addons';
-import { STORY_CHANGED } from '@storybook/core-events';
+import addons from 'storybook/manager-api';
+import { STORY_CHANGED } from 'storybook/internal/core-events';
 import SyntaxHighlighter from 'react-syntax-highlighter';
 import { docco } from 'react-syntax-highlighter/dist/esm/styles/hljs';
+import 'core-js/actual';
 const pretty = require('pretty');
 
 const styles = {

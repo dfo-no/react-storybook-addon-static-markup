@@ -1,5 +1,5 @@
 import React from 'react'
-import addons from '@storybook/addons';
+import addons from 'storybook/manager-api';
 import pretty from 'pretty';
 
 import ReactDOMServer from 'react-dom/server'
